@@ -1,0 +1,113 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f9;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+/* Wrapper */
+.f1 {
+    max-width: 1200px;
+    width: 100%;
+}
+
+/* Heading */
+.f2 {
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 25px;
+    border-bottom: 3px solid #007bff;
+    padding-bottom: 10px;
+    display: inline-block;
+}
+
+/* Grid Container */
+.f3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    width: 100%;
+}
+
+/* Card */
+.f4 {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.f4:hover {
+    transform: translateY(-5px);
+}
+
+/* Image box */
+.f5 {
+    position: relative;
+    height: 180px;
+}
+
+/* Image */
+.f6 {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Content */
+.f7 {
+    padding: 20px;
+}
+
+.f8 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.f9 {
+    font-size: 0.9rem;
+    color: #6c757d;
+    margin-bottom: 15px;
+    height: 3em;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    line-height: 1.4;
+}
+
+.f10 {
+    font-size: 0.8rem;
+    color: #999;
+    margin-bottom: 5px;
+}
+
+.f11 {
+    display: inline-block;
+    margin-top: 15px;
+    font-size: 0.9rem;
+    color: #007bff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.f11:hover {
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .f3 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .f3 {
+        grid-template-columns: 1fr;
+    }
+}

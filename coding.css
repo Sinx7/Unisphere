@@ -1,0 +1,120 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f9;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+/* New wrapper to contain the heading and the grid */
+.a1-wrapper {
+    max-width: 1200px;
+    width: 100%;
+}
+
+/* Styling for the new "Events" heading */
+.a1-heading {
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 25px;
+    border-bottom: 3px solid #007bff; /* Decoration: a blue underline */
+    padding-bottom: 10px;
+    display: inline-block; /* Keeps border tightly wrapped around the text */
+}
+
+.a1-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    width: 100%;
+}
+
+.a1 {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.a1:hover {
+    transform: translateY(-5px);
+}
+
+.a1-image-container {
+    position: relative;
+    height: 180px; /* Fixed height for image consistency */
+}
+
+.a1-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.a1-tag {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    padding: 5px 10px;
+    border-radius: 4px;
+    color: #fff;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+
+.a1-content {
+    padding: 20px;
+}
+
+.a1-title {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #333;
+    margin: 0 0 10px 0;
+}
+
+.a1-description {
+    font-size: 0.9rem;
+    color: #6c757d;
+    margin: 0 0 15px 0;
+    line-height: 1.4;
+    height: 3em; /* Limit description to 2 lines */
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.a1-meta {
+    font-size: 0.8rem;
+    color: #999;
+    margin: 0 0 5px 0;
+}
+
+.a1-details {
+    display: inline-block;
+    margin-top: 15px;
+    font-size: 0.9rem;
+    color: #007bff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.a1-details:hover {
+    text-decoration: underline;
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+    .a1-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .a1-container {
+        grid-template-columns: 1fr;
+    }
+}
